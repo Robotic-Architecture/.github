@@ -1,3 +1,6 @@
+> [!NOTE]
+> Accès au [.github](https://github.com/Robotic-Architecture/.github/tree/main)
+
 ## Ateliers
 > [!IMPORTANT]
 > Les **captures d'écrans et photos** des ateliers doivent être compilées dans un document **.pdf** à nous envoyer (Gabriel BETTON, Titouan BELIER) d'ici le **18 Décembre**.
