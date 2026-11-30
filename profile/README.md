@@ -27,7 +27,11 @@ Selon le défi quelques **slides d'explication** seront appréciées.
 | 5 | Parcours Laser Run | 10/02  |
 | 6 | Duel | 24/02  |
 
+Le planning des futures séances et défis :
 ![](planning.png)
+
+Le prévisionnel de la répartition des tâches :
+![](previsionnel.png)
 
 ### 1. Prise en main
 L'objectif est de se familiariser avec le fonctionnement du robot, prendre connaissance de la documentation, configurer la Rapsberry et les environnements de travail.
@@ -56,10 +60,10 @@ L'objectif est de faire parcourir au robot une trajectoire prédéfinie en boucl
 > ![](wavego_defi2.png)
 
 ### 3. Trajectoire autonome boucle fermée
-L'objectif est de faire parcourir au robot une trajectoire prédéfinie en boucle fermée, en autonome sans contrôle manuel à l'aide des marqueurs Aruco.
+L'objectif est de faire parcourir au robot une trajectoire prédéfinie en boucle fermée, en autonome sans contrôle manuel à l'aide des codes Aruco.
 
 > [!TIP]
-> - Utiliser la caméra avant pour identifier et estimer la pose des marqueurs Aruco
+> - Utiliser la caméra avant pour identifier des codes Aruco
 > - Connaissant leur position dans le monde et leur position sur la caméra, calculer la position du robot
 > - Coder un algorithme pour suivre la trajectoire définir dans le repère monde
 
