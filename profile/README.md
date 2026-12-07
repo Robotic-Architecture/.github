@@ -112,3 +112,9 @@ L'objectif est de faire affronter en duel deux robots.
 > ⭐ Faire un duel entre deux robots, les termes du jeu seront à définir.
 >
 > ![](wavego_defi6.png)
+
+
+
+## Link to student repositories
+
+- [Brazilian Team]()
