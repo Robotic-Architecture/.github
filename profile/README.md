@@ -84,7 +84,8 @@ L'objectif est de "tirer" sur des cibles Aruco avec un émetteur IR.
 > - Utiliser la caméra sur la tourelle pour viser les cibles Aruco
 > - S'asssurer d'avoir atteint la cible en attendant un retour UDP/TCP ou ROS2
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
+> **Le cylindre "canon" doit mesurer 50mm de long et 15mm de diamètre**
 > ⭐ Tirer sur 3 cibles Aruco en s'assurant de les avoir bien touchées. Préciser la méthode utilisée et les choix de conception de la tourelle.
 >
 > ![](wavego_defi4.png)
