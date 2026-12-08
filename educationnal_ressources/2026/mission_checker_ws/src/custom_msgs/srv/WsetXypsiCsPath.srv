@@ -1,4 +1,0 @@
-geometry_msgs/Pose pose_pursuer
-geometry_msgs/Pose pose_target
----
-std_msgs/Float64MultiArray xypsi_cs_path
