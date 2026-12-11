@@ -78,7 +78,10 @@ L'objectif est de faire parcourir au robot une trajectoire prédéfinie en boucl
 ### 4. Tir sur cible en statique
 L'objectif est de "tirer" sur des cibles Aruco avec un émetteur IR.
 
+![](ir_rpi_cannon.png)
+
 > [!TIP]
+> - Un guide d'utilisation de la LED IR est disponible dans educational ressources [ici](https://github.com/Robotic-Architecture/.github/tree/main/educationnal_ressources/2026/shoot_IR).
 > - Utiliser les servos la carte de commande et la caméra fournis
 > - Concevoir et fabriquer une tourelle Pan & Tilt pour orienter un émetteur IR
 > - Utiliser la caméra sur la tourelle pour viser les cibles Aruco
