@@ -65,6 +65,8 @@ L'objectif est de faire parcourir au robot une trajectoire prédéfinie en boucl
 ### 3. Trajectoire autonome boucle fermée
 L'objectif est de faire parcourir au robot une trajectoire prédéfinie en boucle fermée, en autonome sans contrôle manuel à l'aide des codes Aruco.
 
+![](wavego_aruco.png)
+
 > [!TIP]
 > - Utiliser la caméra avant pour identifier des codes Aruco
 > - Connaissant leur position dans le monde et leur position sur la caméra, calculer la position du robot
